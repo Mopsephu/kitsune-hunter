@@ -2,11 +2,10 @@
   "last_normal_stock": [
     "Rocket",
     "Spin",
-    "Bomb",
-    "Eagle",
-    "Quake"
+    "Spring",
+    "Smoke"
   ],
   "kitsune_alerted": false,
-  "last_checked_utc": "2026-11-30T17:24:06.356163+00:00",
+  "last_checked_utc": "2026-11-30T20:34:08.210567+00:00",
   "target_fruit": "kitsune"
 }
