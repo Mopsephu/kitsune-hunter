@@ -2,10 +2,13 @@
   "last_normal_stock": [
     "Rocket",
     "Spin",
-    "Spring",
-    "Smoke"
+    "Blade",
+    "Spike",
+    "Flame",
+    "Dark",
+    "Rubber"
   ],
   "kitsune_alerted": false,
-  "last_checked_utc": "2026-11-30T20:34:08.210567+00:00",
+  "last_checked_utc": "2026-12-01T07:51:10.584822+00:00",
   "target_fruit": "kitsune"
 }
