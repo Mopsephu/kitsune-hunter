@@ -3,11 +3,11 @@
     "Rocket",
     "Spin",
     "Blade",
-    "Flame",
+    "Spring",
     "Dark",
-    "Magma"
+    "Light"
   ],
   "kitsune_alerted": false,
-  "last_checked_utc": "2026-12-04T05:42:12.869421+00:00",
+  "last_checked_utc": "2026-12-04T14:06:31.429926+00:00",
   "target_fruit": "kitsune"
 }
